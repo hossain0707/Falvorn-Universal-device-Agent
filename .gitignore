@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+*.key
+*.pem
+dist/
+build/
+*.egg-info/
+device-data/
+audit-local/
