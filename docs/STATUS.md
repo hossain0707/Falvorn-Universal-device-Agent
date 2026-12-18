@@ -1,0 +1,2 @@
+# Development status
+Core policy prototype and unit test definitions committed. CI configuration added; passing CI has not yet been verified. No physical-device adapter, visual planner, app-store automation or SPYDR integration has been validated. iOS universal control is not guaranteed by owner consent. Production release blocked pending implementation, platform tests, security review and distribution compliance.
